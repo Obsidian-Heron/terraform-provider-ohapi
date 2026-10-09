@@ -1,0 +1,4 @@
+FROM golang:1.27-bookworm
+COPY --from=hashicorp/terraform:1.16.5 /bin/terraform /usr/local/bin/terraform
+# git is not needed: the gate compares go.mod and go.sum with `cmp`, because the container mount has no .git.
+ENV TF_ACC_TERRAFORM_PATH=/usr/local/bin/terraform
