@@ -9,7 +9,7 @@ description: |-
 
 Use this provider to manage ohapi projects, environments and secrets with Terraform.
 
-The provider is not on the Terraform registry yet. Build it from this repository. See the README.
+`terraform init` downloads the provider from the Terraform Registry and verifies its signature.
 
 ## Example
 
@@ -17,7 +17,8 @@ The provider is not on the Terraform registry yet. Build it from this repository
 terraform {
   required_providers {
     ohapi = {
-      source = "obsidian-heron/ohapi"
+      source  = "obsidian-heron/ohapi"
+      version = "~> 0.1"
     }
   }
 }

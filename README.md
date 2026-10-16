@@ -8,7 +8,8 @@ A Terraform provider for [ohapi](https://ohapi.dev). It manages projects, enviro
 terraform {
   required_providers {
     ohapi = {
-      source = "obsidian-heron/ohapi"
+      source  = "obsidian-heron/ohapi"
+      version = "~> 0.1"
     }
   }
 }
